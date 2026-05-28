@@ -1,0 +1,26 @@
+# Logs
+*.log
+
+# Sensitive files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+weather-app/.env
+weather-app/.env.local
+
+# Dependency directories
+node_modules/
+weather-app/node_modules/
+
+# Build outputs
+dist/
+weather-app/dist/
+weather-app/dist-ssr/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+*.suo
